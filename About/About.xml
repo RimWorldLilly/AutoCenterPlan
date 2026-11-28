@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>自动标记地图中心 / Auto Center Plan</name>
+  <author>Local</author>
+  <packageId>local.autocenterplan</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li><li>ludeon.rimworld</li></loadAfter>
+  <description>每张新地图生成后，在游戏定义的中心格自动放置一个原版红色计划格。已有地图可通过“建筑规划 → 指令 → 地图中心”补标并定位。普通读档不会重新放置已删除的标记。偶数尺寸地图采用原版 Map.Center 中心格约定。本版本针对 RimWorld 1.7.4990 编译。</description>
+</ModMetaData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ACP_Button>Map center</ACP_Button>
+  <ACP_Description>Place a single vanilla red planning cell at the center of the current map and move the camera there. New maps are marked automatically. Even-sized maps use RimWorld's own center-cell convention. Only an existing plan on this one cell is replaced.</ACP_Description>
+  <ACP_PlanLabel>Map center</ACP_PlanLabel>
+  <ACP_Marked>Map center marked. Map: {0} × {1}; cell: ({2}, {3}), zero-based coordinates.</ACP_Marked>
+  <ACP_Unavailable>The map center cannot be marked right now.</ACP_Unavailable>
+</LanguageData>

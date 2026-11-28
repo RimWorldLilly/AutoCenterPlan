@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ACP_Button>地图中心</ACP_Button>
+  <ACP_Description>在当前地图的中心格放置一个原版红色计划格，并将镜头移到那里。新地图生成后会自动标记。偶数尺寸地图采用游戏自身的中心格约定。补标时只替换中心这一格的已有计划。</ACP_Description>
+  <ACP_PlanLabel>地图中心</ACP_PlanLabel>
+  <ACP_Marked>已标记地图中心。地图：{0} × {1}；中心格坐标：({2}, {3})，坐标从 0 开始。</ACP_Marked>
+  <ACP_Unavailable>目前无法标记这张地图的中心。</ACP_Unavailable>
+</LanguageData>
