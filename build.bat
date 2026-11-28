@@ -21,14 +21,14 @@ if not exist "Assembly-CSharp.dll" (
     exit /b 1
 )
 
-if not exist "..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll" (
+if not exist "..\..\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll" (
     echo ERROR: Harmony 3.0 for RimWorld 1.7 was not found in the expected Steam Workshop folder.
     echo Update HarmonyPath in AutoCenterPlan.csproj if your Workshop library is elsewhere.
     pause
     exit /b 1
 )
 
-dotnet build "%PROJECT%" --configuration Release --no-restore
+dotnet build "%PROJECT%" --configuration Release
 if errorlevel 1 (
     echo ERROR: Build failed. Check the .NET 10 targeting pack and game reference DLLs.
     pause
