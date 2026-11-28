@@ -14,37 +14,89 @@ namespace AutoCenterPlan
 			{
 				return MarkResult.Unavailable;
 			}
-			IntVec3 center = map.Center;
 			ColorDef namedSilentFail = DefDatabase<ColorDef>.GetNamedSilentFail("PlanRed");
-			if (namedSilentFail == null || !center.InBounds(map))
+			if (namedSilentFail == null)
 			{
 				return MarkResult.Unavailable;
 			}
-			Plan plan = map.planManager.PlanAt(center);
-			if (plan != null && plan.Color == namedSilentFail)
+
+			// Odd dimensions use the single center cell; even dimensions use
+			// the two cells straddling the center on that axis.
+			int xMin = (map.Size.x - 1) / 2;
+			int xMax = map.Size.x / 2;
+			int zMin = (map.Size.z - 1) / 2;
+			int zMax = map.Size.z / 2;
+
+			// Collect the cross cells without adding the intersection twice.
+			System.Collections.Generic.List<IntVec3> cells = new System.Collections.Generic.List<IntVec3>();
+			for (int x = xMin; x <= xMax; x++)
 			{
-				if (replaceExisting && plan.Hidden)
+				for (int z = 0; z < map.Size.z; z++)
 				{
-					plan.Hidden = false;
+					cells.Add(new IntVec3(x, 0, z));
+				}
+			}
+			for (int z = zMin; z <= zMax; z++)
+			{
+				for (int x = 0; x < map.Size.x; x++)
+				{
+					if (x < xMin || x > xMax)
+					{
+						cells.Add(new IntVec3(x, 0, z));
+					}
+				}
+			}
+
+			bool alreadyMarked = true;
+			foreach (IntVec3 cell in cells)
+			{
+				Plan existing = map.planManager.PlanAt(cell);
+				if (existing == null || existing.Color != namedSilentFail)
+				{
+					alreadyMarked = false;
+				}
+				if (existing != null && existing.Color != namedSilentFail && !replaceExisting)
+				{
+					return MarkResult.Occupied;
+				}
+			}
+			if (alreadyMarked)
+			{
+				foreach (IntVec3 cell in cells)
+				{
+					Plan existing = map.planManager.PlanAt(cell);
+					if (existing != null && existing.Hidden)
+					{
+						existing.Hidden = false;
+					}
 				}
 				return MarkResult.AlreadyPresent;
 			}
-			if (plan != null && !replaceExisting)
+
+			if (replaceExisting)
 			{
-				return MarkResult.Occupied;
-			}
-			if (plan != null)
-			{
-				plan.RemoveCell(center);
-				if (plan.CellCount > 0)
+				foreach (IntVec3 cell in cells)
 				{
-					plan.CheckContiguous();
+					Plan existing = map.planManager.PlanAt(cell);
+					if (existing != null)
+					{
+						existing.RemoveCell(cell);
+						if (existing.CellCount > 0)
+						{
+							existing.CheckContiguous();
+						}
+					}
 				}
 			}
-			new Plan(namedSilentFail, map.planManager)
+
+			Plan crossPlan = new Plan(namedSilentFail, map.planManager)
 			{
 				RenamableLabel = "ACP_PlanLabel".Translate()
-			}.AddCell(center);
+			};
+			foreach (IntVec3 cell in cells)
+			{
+				crossPlan.AddCell(cell);
+			}
 			return MarkResult.Created;
 		}
 	}
