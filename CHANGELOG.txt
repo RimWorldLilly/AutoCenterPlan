@@ -1,3 +1,6 @@
+v1.0.13
+- [문서] About.xml 기능 설명 보강, Steam 창작마당 및 GitHub 소스 링크 추가
+
 v1.0.11
 - [문서] About.xml의 modVersion을 누적 커밋 수 규칙에 맞춰 1.0.11로 갱신
 
