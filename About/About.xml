@@ -1,43 +1,64 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>自动标记地图中心 / Auto Center Plan By Lilly</name>
-  <author>Local</author>
+  <name>지도 중앙 표시 / Auto Center Plan</name>
+  <author>Lilly</author>
   <packageId>local.autocenterplan</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>
   <loadAfter><li>brrainz.harmony</li><li>ludeon.rimworld</li></loadAfter>
-  <description>Auto Center Plan By Lilly
+  <description>Auto Center Plan
 
 [한국어]
-RimWorld 지도에 중앙 가로·세로 축선을 표시해 기지 배치, 대칭 건설 및 거리 확인을 쉽게 도와주는 모드입니다.
+새 지도가 생성될 때 지도 중앙을 기준으로 십자형 붉은 계획선을 자동으로 표시합니다. 기지 배치, 대칭 건설 및 지도 중심을 기준으로 한 거리 확인에 유용합니다.
 
 주요 기능:
-• 새 지도가 생성되면 원본 게임의 붉은색 계획선을 사용해 지도 중앙의 가로축과 세로축을 지도 전체에 자동으로 표시합니다.
-• 홀수 크기의 지도는 중앙 한 칸을 기준으로 표시하고, 짝수 크기의 지도는 중앙의 두 칸을 기준으로 표시해 대칭 배치를 쉽게 할 수 있습니다.
-• 이미 생성된 지도에서는 “건축 계획 → 명령 → 지도 중앙”을 선택해 축선을 수동으로 표시하고 카메라를 지도 중앙으로 이동할 수 있습니다.
-• 수동 표시에서는 축선 위치에 있는 기존 계획을 교체할 수 있습니다. 자동 표시는 다른 색상의 계획을 덮어쓰지 않습니다.
-• 일반적인 저장/불러오기로는 표시가 다시 생성되지 않으므로, 플레이어가 계획선을 삭제했다면 불러온 뒤에도 삭제 상태가 유지됩니다.
+• 새 지도 생성 후 중앙 가로축과 세로축을 따라 지도 끝까지 붉은 계획선을 자동으로 표시합니다.
+• 홀수 크기의 축은 중앙 한 줄을 사용하고, 짝수 크기의 축은 중심을 사이에 둔 두 줄을 사용합니다.
+• 이미 생성된 지도에서는 “건축 → 명령 → 지도 중앙”을 실행해 중앙선을 표시하고 카메라를 지도 중앙으로 이동할 수 있습니다.
+• 새 지도 자동 표시 중 중앙선 영역에 다른 계획이 하나라도 있으면 기존 계획을 덮어쓰지 않고 표시 작업 전체를 중단합니다. 일부 선만 표시되는 상황도 방지합니다.
+• 수동 표시에서는 중앙선 영역에 있는 기존 계획을 교체한 뒤 붉은 중앙선을 생성합니다. 이미 같은 중앙선이 있다면 숨겨진 계획선을 다시 표시합니다.
+• 표시선은 게임의 기본 붉은 계획(PlanRed)을 사용합니다. 저장된 지도를 불러올 때 선을 다시 생성하지 않으므로, 직접 삭제한 선은 일반적인 저장/불러오기로 복구되지 않습니다.
 
 지원 버전: RimWorld 1.7
 필수 모드: Harmony
-제작자: Lilly
+제작 및 유지보수: Lilly
 
-[中文]
-为 RimWorld 地图自动标记中心轴线，方便基地布局、对称建造和测量距离。
+[English]
+Automatically marks the center of each newly generated RimWorld map with a cross of vanilla red planning lines. It provides a visual guide for base layout, symmetrical construction, and measuring from the map center.
+
+Features:
+• New maps are automatically marked with red planning lines spanning the central rows and columns.
+• Each odd-sized map axis uses its single middle row or column. Each even-sized axis uses the two rows or columns on either side of the midpoint.
+• On an existing map, use “Architect → Orders → Map center” to create the center marks and move the camera to the map center.
+• Automatic marking preserves existing plans: if any cell along the center cross contains a different plan, the entire automatic marking operation is skipped rather than overwriting it or leaving a partial cross.
+• The manual command replaces plans along the center cross with the red center marks. If the same marks are already present, hidden marks are made visible again.
+• The marks use the vanilla PlanRed planning color. Loading a save does not recreate them, so marks manually removed by the player stay removed after a normal save/load.
+
+Supported version: RimWorld 1.7
+Required mod: Harmony
+Created and maintained by: Lilly
+
+[简体中文]
+在每张新生成的 RimWorld 地图中心自动绘制由原版红色规划标记组成的十字线，方便基地布局、对称建造以及以地图中心为基准测量距离。
 
 功能：
-• 新地图生成后，自动使用原版红色规划线标出地图中心的横向和纵向轴线，贯穿整张地图。
-• 奇数尺寸使用中央一格；偶数尺寸使用中心两侧的两格，便于对称规划。
-• 已有地图可通过“建筑规划 → 指令 → 地图中心”手动标记，并将镜头移至地图中心。
-• 手动标记时可替换轴线位置已有的规划；自动标记不会覆盖其他颜色的规划。
-• 普通读档不会重新生成标记，玩家删除规划后不会因读档而恢复。
+• 新地图生成后，沿地图中央的横向和纵向轴线自动绘制贯穿地图的红色规划线。
+• 奇数尺寸的轴线使用中间一行或一列；偶数尺寸的轴线使用中心两侧的两行或两列。
+• 对于已有地图，可使用“建筑规划 → 指令 → 地图中心”手动创建中心线，并将镜头移动到地图中心。
+• 自动标记会保护已有规划：如果中心十字线区域内存在其他规划，整个自动标记操作都会跳过，不会覆盖原有规划，也不会留下不完整的线条。
+• 手动标记会替换中心十字线区域内的已有规划，并创建红色中心线。如果相同的中心线已经存在，则会重新显示被隐藏的标记。
+• 标记使用游戏原版的 PlanRed 红色规划。读取存档时不会重新生成标记，因此玩家手动删除的线条不会在正常读档后恢复。
 
-适用版本：RimWorld 1.7
+支持版本：RimWorld 1.7
 前置模组：Harmony
-作者：Lilly
+制作与维护：Lilly
 
-ori Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3841298609
-Source code: https://github.com/RimWorldLilly/AutoCenterPlan</description>
-<modVersion>1.0.14</modVersion></ModMetaData>
+원본 모드 (Steam 창작마당):
+https://steamcommunity.com/sharedfiles/filedetails/?id=3841298609
+
+Source code:
+https://github.com/RimWorldLilly/AutoCenterPlan</description>
+  <modVersion>1.0.17</modVersion>
+</ModMetaData>
