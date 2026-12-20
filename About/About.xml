@@ -8,5 +8,21 @@
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>
   <loadAfter><li>brrainz.harmony</li><li>ludeon.rimworld</li></loadAfter>
-  <description>每张新地图生成后，在游戏定义的中心格自动放置一个原版红色计划格。已有地图可通过“建筑规划 → 指令 → 地图中心”补标并定位。普通读档不会重新放置已删除的标记。偶数尺寸地图采用原版 Map.Center 中心格约定。本版本针对 RimWorld 1.7.4990 编译。</description>
-<modVersion>1.0.11</modVersion></ModMetaData>
+  <description>Auto Center Plan By Lilly
+
+为 RimWorld 地图自动标记中心轴线，方便基地布局、对称建造和测量距离。
+
+功能：
+• 新地图生成后，自动使用原版红色规划线标出地图中心的横向和纵向轴线，贯穿整张地图。
+• 奇数尺寸使用中央一格；偶数尺寸使用中心两侧的两格，便于对称规划。
+• 已有地图可通过“建筑规划 → 指令 → 地图中心”手动标记，并将镜头移至地图中心。
+• 手动标记时可替换轴线位置已有的规划；自动标记不会覆盖其他颜色的规划。
+• 普通读档不会重新生成标记，玩家删除规划后不会因读档而恢复。
+
+适用版本：RimWorld 1.7
+前置模组：Harmony
+作者：Lilly
+
+Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3841298609
+Source code: https://github.com/RimWorldLilly/AutoCenterPlan</description>
+<modVersion>1.0.13</modVersion></ModMetaData>
