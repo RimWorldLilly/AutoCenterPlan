@@ -10,6 +10,21 @@
   <loadAfter><li>brrainz.harmony</li><li>ludeon.rimworld</li></loadAfter>
   <description>Auto Center Plan By Lilly
 
+[한국어]
+RimWorld 지도에 중앙 가로·세로 축선을 표시해 기지 배치, 대칭 건설 및 거리 확인을 쉽게 도와주는 모드입니다.
+
+주요 기능:
+• 새 지도가 생성되면 원본 게임의 붉은색 계획선을 사용해 지도 중앙의 가로축과 세로축을 지도 전체에 자동으로 표시합니다.
+• 홀수 크기의 지도는 중앙 한 칸을 기준으로 표시하고, 짝수 크기의 지도는 중앙의 두 칸을 기준으로 표시해 대칭 배치를 쉽게 할 수 있습니다.
+• 이미 생성된 지도에서는 “건축 계획 → 명령 → 지도 중앙”을 선택해 축선을 수동으로 표시하고 카메라를 지도 중앙으로 이동할 수 있습니다.
+• 수동 표시에서는 축선 위치에 있는 기존 계획을 교체할 수 있습니다. 자동 표시는 다른 색상의 계획을 덮어쓰지 않습니다.
+• 일반적인 저장/불러오기로는 표시가 다시 생성되지 않으므로, 플레이어가 계획선을 삭제했다면 불러온 뒤에도 삭제 상태가 유지됩니다.
+
+지원 버전: RimWorld 1.7
+필수 모드: Harmony
+제작자: Lilly
+
+[中文]
 为 RimWorld 地图自动标记中心轴线，方便基地布局、对称建造和测量距离。
 
 功能：
@@ -25,4 +40,4 @@
 
 Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3841298609
 Source code: https://github.com/RimWorldLilly/AutoCenterPlan</description>
-<modVersion>1.0.13</modVersion></ModMetaData>
+<modVersion>1.0.14</modVersion></ModMetaData>
