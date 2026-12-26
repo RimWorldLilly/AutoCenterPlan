@@ -2,6 +2,7 @@
 <ModMetaData>
   <name>지도 중앙 표시 / Auto Center Plan</name>
   <author>Lilly</author>
+  <url>https://github.com/RimWorldLilly/AutoCenterPlan</url>
   <packageId>local.autocenterplan</packageId>
   <modIconPath>Lilly_64</modIconPath>
   <supportedVersions><li>1.7</li></supportedVersions>
@@ -71,5 +72,5 @@ https://github.com/RimWorldLilly/AutoCenterPlan
 Copyright holder: Copyright (C) 2026 Lilly
 License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/AutoCenterPlan/blob/main/LICENSE</description>
-  <modVersion>1.0.19</modVersion>
+  <modVersion>1.0.20</modVersion>
 </ModMetaData>
